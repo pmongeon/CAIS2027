@@ -78,4 +78,12 @@ Every year, The CAIS/ACSI Awards recognize exceptional work from Master’s rese
 - Adrien Savard-Arseneault (Université de Montréal)
 - Adelaide Tracey (SUNY Upstate)
 
+## Our Sponsors
+
+CAIS2027 is proud to be sponsored by the following organizations:
+
+    Érudit
+    The Canadian Association of Research Libraries (CARL)
+    Calcul Québec
+
 For more information, contact us at <a href="mailto:conference@cais-acsi.ca">conference@cais-acsi.ca</a>.
