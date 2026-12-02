@@ -53,4 +53,8 @@ Montréal (QC) H3T 1N8
 
 ## Accommodations
 
-Information to come
+There are several hotels and accommodations within walking distance of the venue, providing comfortable options for our attendees. We recommend the following:
+
+- Hotel Terrasse Royale
+- Spark by Hilton Montreal Midtown
+- Stay on Université de Montréal campus! Use our CAIS group booking rate to stay on-campus at a low cost. [Click here for more information on how to book.](https://direct-book.com/properties/zumhoteldirect?locale=fr&items[0][adults]=1&items[0][children]=0&items[0][infants]=0&currency=CAD&checkInDate=2027-05-30&checkOutDate=2027-06-05&trackPage=no&promocode=CAIS2027)
