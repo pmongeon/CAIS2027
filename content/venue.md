@@ -57,4 +57,4 @@ There are several hotels and accommodations within walking distance of the venue
 
 - Hotel Terrasse Royale
 - Spark by Hilton Montreal Midtown
-- Stay on Université de Montréal campus! Use our CAIS group booking rate to stay on-campus at a low cost. [Click here for more information on how to book.](https://direct-book.com/properties/zumhoteldirect?locale=fr&items[0][adults]=1&items[0][children]=0&items[0][infants]=0&currency=CAD&checkInDate=2027-05-30&checkOutDate=2027-06-05&trackPage=no&promocode=CAIS2027)
+- Séjournez sur le campus de l'Université de Montréal. Nous offrirons un tarif de groupe pour les participants qui souhaitent séjourner sur le campus à un coût réduit.[Clique ici pour en savoir plus sur comment réserver.](https://direct-book.com/properties/zumhoteldirect?locale=fr&items[0][adults]=1&items[0][children]=0&items[0][infants]=0&currency=CAD&checkInDate=2027-05-30&checkOutDate=2027-06-05&trackPage=no&promocode=CAIS2027)
