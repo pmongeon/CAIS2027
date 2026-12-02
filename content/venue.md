@@ -55,6 +55,6 @@ Montréal (QC) H3T 1N8
 
 There are several hotels and accommodations within walking distance of the venue, providing comfortable options for our attendees. We recommend the following:
 
-- Hotel Terrasse Royale
-- Spark by Hilton Montreal Midtown
+- [Hotel Terrasse Royale](https://terrasse-royale.com/)
+- [Spark by Hilton Montreal Midtown](https://www.hilton.com/en/hotels/yulmtpe-spark-montreal-midtown/?WT.mc_id=zlada0ww1pe2psh3ggl4advbpp5dkt6multibr7_342595048_1003528)
 - Séjournez sur le campus de l'Université de Montréal. Nous offrirons un tarif de groupe pour les participants qui souhaitent séjourner sur le campus à un coût réduit.[Clique ici pour en savoir plus sur comment réserver.](https://direct-book.com/properties/zumhoteldirect?locale=fr&items[0][adults]=1&items[0][children]=0&items[0][infants]=0&currency=CAD&checkInDate=2027-05-30&checkOutDate=2027-06-05&trackPage=no&promocode=CAIS2027)
