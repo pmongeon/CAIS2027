@@ -85,6 +85,8 @@ CAIS2027 is proud to be sponsored by the following organizations:
 - The Canadian Association of Research Libraries (CARL)
 - Calcul Québec
 
+![Érudit](/img/erudit.png)
 ![CARL 2027](/img/carl.png)
+![Calcul Québec](/img/calculquebec.jpg)
 
 For more information, contact us at <a href="mailto:conference@cais-acsi.ca">conference@cais-acsi.ca</a>.
